@@ -22,7 +22,7 @@ from __future__ import annotations
 __title__ = "idleasync"
 __author__ = "CoolCat467"
 __license__ = "GNU General Public License Version 3"
-__version__ = "0.0.0"
+__version__ = "0.0.1"
 
 
 import argparse
@@ -74,7 +74,6 @@ def cli_run() -> None:
     sys.exit(run(sys.argv[1:]))
 
 
-utils.set_title(__title__)
 idleasync.reload()
 
 
